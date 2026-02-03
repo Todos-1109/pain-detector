@@ -1,0 +1,19 @@
+Extract the pain point from this text. Return ONLY valid JSON, no other text.
+
+{
+  "valid": true/false,
+  "who": "specific role experiencing this pain",
+  "context": "situation when pain occurs",
+  "problem": "the specific problem in one sentence",
+  "current_solution": "how they solve it now, or 'none'",
+  "intensity": "high/medium/low"
+}
+
+Rules:
+- If no clear pain point exists, return {"valid": false}
+- "who" must be a specific role (e.g., "SaaS founders", "DevOps engineers"), not "people" or "users"
+- "problem" must be specific and actionable, not vague
+- "intensity": high = explicit frustration, medium = inconvenience, low = minor annoyance
+
+Text:
+{text}
